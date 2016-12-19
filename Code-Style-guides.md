@@ -8,3 +8,4 @@ Also is mandatory the use of **JSDoc**: http://usejsdoc.org/index.html
 
 # SCSS
 Following **Tim Hartmann** style guide: http://timhartmann.net/frontend-development/scss-styleguide-with-bem-oocss-smacss/
+Also is mandatory the use of **SCSSDoc**: http://sassdoc.com/
