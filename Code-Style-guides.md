@@ -1,5 +1,5 @@
 # PHP
-Following **PSR-2** standard style guide: http://www.php-fig.org/psr/psr-2/
+Following **WordPress** standard style guide: https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/
 Also is mandatory the use of **PHPDocumentor**: https://phpdoc.org/docs/latest/guides/docblocks.html 
 
 # Javascript
